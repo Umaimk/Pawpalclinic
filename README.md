@@ -3,7 +3,7 @@
 A responsive landing page for a **fictional** pet clinic, built with React, TypeScript and Vite.
 All clinic content (name, hours, services) is made-up sample data. No real clinic data is used.
 
-**Live site:** _TODO: paste your Netlify or Vercel URL here after deploying_
+**Live site:** _TODO: paste your Vercel URL here after deploying_
 
 ## Features
 
@@ -58,14 +58,7 @@ public/
 
 The base styles are the phone layout, and `min-width` media queries add the larger layouts.
 
-## Deploy
-
-### Netlify
-1. Push this repo to GitHub.
-2. In Netlify choose **Add new site → Import an existing project** and pick the repo.
-3. Build command `npm run build`, publish directory `dist` (also set in `netlify.toml`).
-
-### Vercel
+## Deploy (Vercel)
 1. Choose **Add New → Project** and import the repo.
 2. Vercel detects Vite automatically (build `npm run build`, output `dist`).
 
@@ -73,4 +66,4 @@ Then paste the live URL at the top of this README.
 
 ## Tech
 
-React 19, TypeScript, Vite, plain CSS (flexbox and media queries).
+React 19, TypeScript, Vite, plain CSS (flexbox and media queries), deployed on Vercel.
