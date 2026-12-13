@@ -11,7 +11,10 @@ export default function Services() {
               <span className="card__icon" aria-hidden="true">{s.icon}</span>
               <h3>{s.title}</h3>
               <p>{s.description}</p>
-              <p className="card__price">{s.price}</p>
+              <p className="card__price">
+             <span className="visually-hidden">Price: </span>
+                {s.price}
+              </p>
             </li>
           ))}
         </ul>
