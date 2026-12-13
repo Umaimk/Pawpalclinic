@@ -3,7 +3,7 @@
 A responsive landing page for a **fictional** pet clinic, built with React, TypeScript and Vite.
 All clinic content (name, hours, services) is made-up sample data. No real clinic data is used.
 
-**Live site:** _TODO: paste your Vercel URL here after deploying_
+https://pawpalclinic.vercel.app/
 
 ## Features
 
@@ -18,8 +18,7 @@ All clinic content (name, hours, services) is made-up sample data. No real clini
 Requires Node.js 20 or newer.
 
 ```bash
-git clone <your-repo-url>
-cd pawpals-clinic
+git clone https://github.com/Umaimk/Pawpalclinic.git
 npm install
 npm run dev        # dev server at http://localhost:5173
 ```
@@ -59,10 +58,8 @@ public/
 The base styles are the phone layout, and `min-width` media queries add the larger layouts.
 
 ## Deploy (Vercel)
-1. Choose **Add New → Project** and import the repo.
-2. Vercel detects Vite automatically (build `npm run build`, output `dist`).
+https://pawpalclinic.vercel.app/
 
-Then paste the live URL at the top of this README.
 
 ## Tech
 
